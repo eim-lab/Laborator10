@@ -31,12 +31,18 @@ android {
     namespace 'ro.pub.cs.systems.eim.lab10.siplinphone'
 }
 
+repositories {
+    flatDir {
+        dirs("libs")
+    }
+}
+
 dependencies {
     def kotlin_version = rootProject.ext.kotlin_version
     implementation "org.jetbrains.kotlin:kotlin-stdlib:$kotlin_version"
     implementation 'androidx.core:core-ktx:1.17.0'
     implementation 'androidx.appcompat:appcompat:1.7.1'
     implementation 'com.google.android.material:material:1.13.0'
-    implementation 'org.linphone:linphone-sdk-android:5.0+'
+    implementation(name:'linphone-sdk-android-5.3.96', ext:'aar')
     implementation 'androidx.media:media:1.7.1'
 }

@@ -27,9 +27,15 @@ android {
     namespace 'ro.pub.cs.systems.eim.lab10.siplinphone'
 }
 
+repositories {
+    flatDir {
+        dirs("libs")
+    }
+}
+
 dependencies {
     implementation 'androidx.appcompat:appcompat:1.7.1'
     implementation 'com.google.android.material:material:1.13.0'
-    implementation 'org.linphone:linphone-sdk-android:5.0+'
+    implementation(name:'linphone-sdk-android-5.3.96', ext:'aar')
     implementation 'androidx.media:media:1.7.1'
 }
